@@ -1,0 +1,5 @@
+total 8
+-rw-rw-r-- 1 vboxuser vboxuser   0 Feb 18 16:14 data.json
+-rw-rw-r-- 1 vboxuser vboxuser   0 Feb 20 13:34 directory_snapshot.txt
+-rw-rw-r-- 1 vboxuser vboxuser  32 Feb 18 16:27 logs.txt
+-rw-rw-r-- 1 vboxuser vboxuser 120 Feb 18 16:16 users.txt
